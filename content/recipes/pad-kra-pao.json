@@ -1,0 +1,130 @@
+{
+  "title": "Pad Kra Pao",
+  "slug": "pad-kra-pao",
+  "number": 6,
+  "category": "Mains",
+  "place": {
+    "city": "Bangkok",
+    "country": "Thailand"
+  },
+  "tags": [
+    "Thailand",
+    "spicy"
+  ],
+  "excerpt": "Pad Kra Pao is one of those dishes that proves great food doesn't need to be complicated. Fragrant holy basil, garlic and chilli are wok-fried with minced meat until bold, savoury and slightly spicy, then finished with a glossy sauce that clings to every bite. It's fast, fiery and deeply satisfying — the kind of plate you'd find on a Bangkok street corner, served over hot jasmine rice with a crisp fried egg on top. Simple in technique, big in flavour, and dangerously moreish.",
+  "prep_time_mins": 30,
+  "cook_time_mins": 30,
+  "servings": {
+    "count": 4,
+    "unit": "serves"
+  },
+  "hero_image": "/images/recipes/pad-kra-pao/hero.jpg",
+  "hero_alt": "Pad kra pao with crispy fried egg served over jasmine rice",
+  "instagram_reel": "https://www.instagram.com/reel/DOG5lZCjJny/",
+  "ingredients": [
+    {
+      "items": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "pork mince"
+        },
+        {
+          "qty": 4,
+          "item": "garlic cloves"
+        },
+        {
+          "qty": 1,
+          "item": "chilli"
+        },
+        {
+          "qty": 1,
+          "item": "shallot"
+        },
+        {
+          "qty": 1,
+          "unit": "cup",
+          "item": "jasmine rice"
+        },
+        {
+          "qty": 1,
+          "unit": "handful",
+          "item": "green beans",
+          "note": "chopped"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "dark soy"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "light soy"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tbsp",
+          "item": "fish sauce"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tbsp",
+          "item": "oyster sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "puck",
+          "item": "palm sugar",
+          "note": "finely cut"
+        },
+        {
+          "item": "Thai holy basil or alternative"
+        },
+        {
+          "qty": 2,
+          "item": "eggs"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "steps": [
+        {
+          "text": "Wash rice to remove starch. Then add this in a pan with boiling water to cook"
+        },
+        {
+          "text": "Blend 3 cloves, 1 chilli, 1 shallot. Blend until it forms a paste"
+        },
+        {
+          "text": "Heat up oil in a pan medium to high heat and add in the pork mince. Cook until it starts to sear and crisp. It can take a few minutes before it starts to crisp. Once coloured, remove from the heat and set aside."
+        },
+        {
+          "text": "In the same pan, add in the blended paste with a bit of oil and sauté for 1-2 minutes. Then add in the green beans and sauté for a further minute."
+        },
+        {
+          "text": "Now add back in the pork mince into this mixture and season with salt."
+        },
+        {
+          "text": "For the sauce: in a bowl, combine half a puck of palm sugar, 2tbsp dark soy, 2tbsp light soy, 1.5tbsp fish sauce, 1.5tbsp oyster sauce"
+        },
+        {
+          "text": "Add in the sauce to the pan and mix well for 1-2 minutes"
+        },
+        {
+          "text": "Add a few sprigs of basil and allow to fry for a further few minutes"
+        },
+        {
+          "text": "Place a pan with neutral oil, then add in one egg white and allow it to fry/bubble up. Once it's crispy round the edges, add the yolk to the centre and remove the egg after 1 more minute"
+        },
+        {
+          "text": "Serve this over the fluffy jasmine rice, topped with your crispy egg"
+        }
+      ]
+    }
+  ],
+  "notes": null,
+  "published": "2026-07-05T09:00:00.000Z",
+  "featured": false
+}

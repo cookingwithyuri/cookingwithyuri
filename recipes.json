@@ -1,0 +1,467 @@
+{
+  "brand": "cookingwithyuri",
+  "source": "Extracted from pantry-publish.lovable.app on 2026-07-15",
+  "image_base": "https://yupvsgsxmoowdeuertkq.supabase.co/storage/v1/object/public/recipe-images/",
+  "categories": [
+    "Starters",
+    "Mains",
+    "Snacks",
+    "Desserts"
+  ],
+  "recipes": [
+    {
+      "title": "Mussels Buzara",
+      "slug": "mussels-buzara",
+      "category": "Mains",
+      "tags": [
+        "Croatian",
+        "Seafood"
+      ],
+      "excerpt": "Mussels Buzara is a celebration of simplicity and the sea. Fresh mussels are steamed open in a light, aromatic broth of garlic, white wine, parsley and olive oil, creating a sauce that's briny, fragrant and made for mopping up with crusty bread. It's the kind of dish you'd linger over on a sun-washed Adriatic coast — effortless, honest cooking where every ingredient earns its place. Elegant in its restraint, yet full of depth, it's seafood at its purest.",
+      "prep_time_mins": 0,
+      "cook_time_mins": 0,
+      "servings": 4,
+      "hero_image": "mussels-buzara/1768376872593-IMG_5572.JPG",
+      "instagram_reel": "https://www.instagram.com/reel/DQ7R4dzDJAs/",
+      "ingredients": [
+        "1kg fresh mussels, cleaned and debearded",
+        "3 tbsp extra virgin olive oil",
+        "3-4 garlic cloves, finely sliced",
+        "1 shallot, finely chopped",
+        "Handful of dry breadcrumbs",
+        "150ml of dry white wine",
+        "A bunch of parsley, finely chopped",
+        "Freshly ground black pepper",
+        "Optional: a small knob of butter for richness"
+      ],
+      "method": [
+        "Rinse the mussels under cold water and discard any that are open and don't close when tapped.",
+        "Heat the olive oil in a wide, deep pan over medium heat. Add the garlic, and shallots and gently sizzle until fragrant, don't let it colour.",
+        "Add the mussels, cover with a lid, and steam for 3–5 minutes, shaking the pan once or twice, until the shells open.",
+        "Add a small knob of butter to round out the sauce. Then pour in the white wine and bring to a lively simmer. Let it reduce for 1–2 minutes to cook off the alcohol.",
+        "Remove the lid and add in the breadcrumbs and most of the parsley. Mix together gently.",
+        "Transfer to a bowl, add the remaining parsley and enjoy!"
+      ],
+      "notes": "I would recommend having a warm bread on the side for dipping all of that delicious sauce!"
+    },
+    {
+      "title": "Pad Kra Pao",
+      "slug": "pad-kra-pao",
+      "category": "Mains",
+      "tags": [
+        "Thailand",
+        "spicy"
+      ],
+      "excerpt": "Pad Kra Pao is one of those dishes that proves great food doesn't need to be complicated. Fragrant holy basil, garlic and chilli are wok-fried with minced meat until bold, savoury and slightly spicy, then finished with a glossy sauce that clings to every bite. It's fast, fiery and deeply satisfying — the kind of plate you'd find on a Bangkok street corner, served over hot jasmine rice with a crisp fried egg on top. Simple in technique, big in flavour, and dangerously moreish.",
+      "prep_time_mins": 30,
+      "cook_time_mins": 30,
+      "servings": 4,
+      "hero_image": "pad-kra-pao/1768375566733-IMG_2330.JPG",
+      "instagram_reel": "https://www.instagram.com/reel/DOG5lZCjJny/",
+      "ingredients": [
+        "300g pork mince",
+        "4 garlic cloves",
+        "1 chilli",
+        "1 shallot",
+        "1 cup of jasmine rice",
+        "Handful of green beans, chopped",
+        "2 tbsp dark soy",
+        "2 tbsp light soy",
+        "1.5 tbsp fish sauce",
+        "1.5 tbsp oyster sauce",
+        "Puck of palm sugar, finely cut",
+        "Thai holy basil or alternative",
+        "2 eggs"
+      ],
+      "method": [
+        "Wash rice to remove starch. Then add this in a pan with boiling water to cook",
+        "Blend 3 cloves, 1 chilli, 1 shallot. Blend until it forms a paste",
+        "Heat up oil in a pan medium to high heat and add in the pork mince. Cook until it starts to sear and crisp. It can take a few minutes before it starts to crisp. Once coloured, remove from the heat and set aside.",
+        "In the same pan, add in the blended paste with a bit of oil and sauté for 1-2 minutes. Then add in the green beans and sauté for a further minute.",
+        "Now add back in the pork mince into this mixture and season with salt.",
+        "For the sauce: in a bowl, combine half a puck of palm sugar, 2tbsp dark soy, 2tbsp light soy, 1.5tbsp fish sauce, 1.5tbsp oyster sauce",
+        "Add in the sauce to the pan and mix well for 1-2 minutes",
+        "Add a few sprigs of basil and allow to fry for a further few minutes",
+        "Place a pan with neutral oil, then add in one egg white and allow it to fry/bubble up. Once it's crispy round the edges, add the yolk to the centre and remove the egg after 1 more minute",
+        "Serve this over the fluffy jasmine rice, topped with your crispy egg"
+      ],
+      "notes": null
+    },
+    {
+      "title": "Bao Buns with Char Siu Pork",
+      "slug": "bao-buns-with-char-siu-pork",
+      "category": "Mains",
+      "tags": [
+        "Chinese",
+        "Buns",
+        "dough"
+      ],
+      "excerpt": "Bao buns are soft, cloud-like pillows of steamed bread, warm and gently sweet, designed to cradle bold, savoury fillings. Light as air yet deeply comforting, they're the perfect balance of delicate texture and rich flavour — whether filled with slow-braised meats, crisp vegetables, or something spicy and indulgent. Each bite is tender, warm, and satisfying. Simple dough. Endless possibilities.",
+      "prep_time_mins": 60,
+      "cook_time_mins": 40,
+      "servings": 4,
+      "hero_image": "bao-buns-with-char-siu-pork/1768305534948-IMG_1459.JPG",
+      "instagram_reel": "https://www.instagram.com/p/DMs5klrMzny/",
+      "ingredient_sections": [
+        {
+          "section": "Bao Ingredients",
+          "items": [
+            "360ml of whole milk - warm",
+            "7g of instant yeast",
+            "40g of sugar",
+            "600g all purpose flour",
+            "6g of baking powder",
+            "3g salt"
+          ]
+        },
+        {
+          "section": "Char Siu Pork Ingredients",
+          "items": [
+            "1 1/2 tbsp brown sugar",
+            "1/4 cup honey",
+            "1/4 cup hoisin sauce",
+            "2 tbsp light soy sauce",
+            "1 tbsp dark soy sauce",
+            "1 tsp Chinese five spice powder",
+            "1 tbsp oil (vegetable or canola)",
+            "2 tsp red food colouring"
+          ]
+        },
+        {
+          "section": "Pickled Carrot",
+          "items": [
+            "1 medium carrot, peeled",
+            "1/4 large daikon or white radish, peeled, cut the same as carrots",
+            "1 cup of boiling water",
+            "4 tbsp white sugar",
+            "2 tsp fine salt",
+            "6 tbsp rice wine vinegar"
+          ]
+        }
+      ],
+      "method_sections": [
+        {
+          "section": "Method Bao Buns",
+          "steps": [
+            "Mix the milk, yeast and sugar in a bowl - rest for 5 minutes",
+            "In a separate bowl add the flour, baking powder and salt - whisk",
+            "Add the wet mixture to the dry - knead until smooth (3-5 mins). Cover with cling film, rest for 10 minutes and then knead again until smooth (1-2 mins)",
+            "Place in a bowl, cover and let it rise for an hour.",
+            "In the meantime, cut squares of parchment paper",
+            "Hit the air out of the dough and cut into 50-70 gram pieces. Form them into balls",
+            "Cover them with a damp towel to keep them from drying out",
+            "Lightly flour the work surface and roll them to 2 1/4 x 4 1/2 inch & 1/4 inch thick",
+            "Brush one side with vegetable oil > fold on a piece of parchment paper",
+            "Place on baking sheet and let them rise for 10 mins",
+            "Get pot of simmering water > place the steamer on top > add buns > cover and let them steam for 10 minutes in low-to-medium heat (don't remove the lid to check).",
+            "After 10 minutes, cut the heat and let them sit there for a further 4 minutes. Then they're ready"
+          ]
+        },
+        {
+          "section": "Method Char Siu Pork",
+          "steps": [
+            "Pre-heat oven to 180 degrees",
+            "Cut pork in half to make two long strips. Mix marinade ingredients in a bowl. Place the pork and marinade in a stain proof container or ziplock bag. Marinate 24 to 48 hours in the fridge (3 hours is the bare minimum).",
+            "Remove pork from the marinade, save marinade. Place pork on rack and place in oven for 20 minutes. You can also add water to a tray in the oven to create more humidity to help tenderise the pork.",
+            "While waiting, transfer the reserved marinade to a small saucepan and add the extra honey. Heat over medium-high until it begins to simmer, then let it cook for around 2 minutes until it thickens slightly. Take off the heat and set aside.",
+            "Take the pork out of the oven and brush it generously with the marinade, then flip it over and brush the other side. Return to the oven and roast for another 20 minutes.",
+            "Remove the pork again, brush with more marinade, flip, brush the other side, and roast for an additional 20 minutes. If it starts to brown too quickly, loosely cover with foil.",
+            "Brush with one final layer of marinade and bake for another 10 minutes, or until the outside is caramelised and sticky. The pork should be tender but still hold together, not falling apart like pulled pork. Let it rest for 10 minutes before slicing."
+          ]
+        },
+        {
+          "section": "Method Pickled Carrots",
+          "steps": [
+            "In a bowl or jar, mix the salt and sugar into the hot water until fully dissolved. Pour in the vinegar and stir to combine. Add the carrots and daikon, ensuring they are mostly submerged in the liquid.",
+            "Let it rest for at least 2-3 hours",
+            "Drain well before using, or simply remove the amount of vegetables you need, leaving the liquid behind."
+          ]
+        }
+      ],
+      "notes": "Fill the buns with anything from slow-braised meats and crispy fried chicken to roasted vegetables, mushrooms, prawns, or tofu, and let texture and contrast do the work."
+    },
+    {
+      "title": "Brigadeiro",
+      "slug": "brigadeiro",
+      "category": "Snacks",
+      "tags": [
+        "Brazilian",
+        "Chocolate Truffle",
+        "Sweet Treat",
+        "Rich"
+      ],
+      "excerpt": "Brigadeiro is Brazil's most beloved sweet — small chocolate truffle balls that are rich, fudgy, and irresistibly moreish. Made by slowly cooking condensed milk with cocoa until thick and glossy, then rolled into bite-sized spheres and coated in chocolate sprinkles, they're simple in form but deeply indulgent. Soft in the centre, slightly chewy on the outside, and full of pure chocolate comfort. One is never enough.",
+      "prep_time_mins": 20,
+      "cook_time_mins": 0,
+      "servings": 21,
+      "hero_image": "brigadeiro/1768304735170-IMG_1582.JPG",
+      "instagram_reel": "https://www.instagram.com/p/DMiR5Hnsc0k/",
+      "ingredients": [
+        "395g sweetened condensed milk",
+        "100g double cream",
+        "15g margarine or unsalted butter",
+        "23g cocoa powder (50% dark)",
+        "Mini chocolate flakes"
+      ],
+      "method": [
+        "Add the condensed milk and cacao powder to a pan (off heat) and mix together well",
+        "Add in the double cream, mix well. Then add the margarine and turn on the heat",
+        "Mix over high heat constantly without stopping until the mixture thickens and leaves a clear path",
+        "Remove off the pan and continue to stir for another minute to help give it the shine",
+        "Place cling film over a container and pour in the mixture. Wrap up the mixture and set aside to cool",
+        "Take out tub and massage the dough slightly to activate the fat in the mixture and to give the brigadeiro more shine + allows the chocolate flakes to stick to the mixture better",
+        "Roll out small portions (approx. 18 grams) and place into a bowl of chocolate flakes",
+        "Place into a holder and serve. Enjoy!"
+      ],
+      "notes": "Beyond the classic chocolate, brigadeiro can be reinvented in countless ways — from pistachio and hazelnut to coffee, coconut, salted caramel, or citrus — each coating and flavour giving this little sweet a whole new personality."
+    },
+    {
+      "title": "Cottage Pie",
+      "slug": "cottage-pie",
+      "category": "Mains",
+      "tags": [
+        "British",
+        "Pie",
+        "Comfort Food"
+      ],
+      "excerpt": "Cottage Pie is the kind of dish that never goes out of style. Rich, slow-simmered beef layered with tender vegetables and finished with a blanket of creamy mashed potatoes, baked until golden and lightly crisp on top. It's hearty, familiar, and endlessly comforting — the sort of meal that warms you from the inside out.",
+      "prep_time_mins": 30,
+      "cook_time_mins": 45,
+      "servings": 4,
+      "hero_image": "shepherds-pie/1768303865469-tempImagehxfhQj.jpg",
+      "instagram_reel": null,
+      "ingredients": [
+        "500g beef mince",
+        "1 finely diced onion",
+        "1 finely diced carrot",
+        "1 finely diced celery",
+        "2 cloves of crushed garlic",
+        "2 tbsp tomato puree",
+        "Fresh herbs: rosemary, thyme, bay leaf",
+        "250ml red wine",
+        "1kg Maris Piper potatoes",
+        "Knobs of butter"
+      ],
+      "method": [
+        "Throw ~500g minced beef into a medium-high pan laced with olive oil",
+        "Cook out the water and then fry until it starts to caramelise ~7 mins, then add in 1 finely diced onion, carrot and stick of celery",
+        "Once fragrant, add in 2 tbsp of tomato puree and a bunch of fresh herbs like rosemary, thyme, bay leaf, mix to combine, then deglaze with 250ml of red wine",
+        "Allow the wine to reduce for 2 mins, then go in with 300ml beef or chicken stock",
+        "Simmer on low for an hour till it's thick and delicious, then add in some frozen peas and your filling is done",
+        "Mashed potato: peel and boil 1kg of Maris Piper potatoes, then chop and boil till very tender ~12 mins",
+        "Strain then mash and season with sea salt, black pepper and add in a few knobs of butter",
+        "Combine together, then add in a dash of milk, a little grated cheddar, some parmigiano and combine - then once cooled a little throw in two egg yolks",
+        "Assembly: add your cooled beef mince to a baking dish, then top with your mashed potato and smooth out",
+        "Score a few lines with a fork, grate over more parmigiano, then bake at 200c for 30 mins or till the top is crisp",
+        "Let this rest for 20 mins before slicing"
+      ],
+      "notes": null
+    },
+    {
+      "title": "Sticky Toffee Pudding",
+      "slug": "sticky-toffee-pudding",
+      "category": "Desserts",
+      "tags": [
+        "Dessert",
+        "British",
+        "Comfort Food",
+        "Sticky Toffee",
+        "Pudding"
+      ],
+      "excerpt": "A true British classic, reimagined with care. This sticky toffee pudding is impossibly soft and rich, made with sweet dates folded into a warm, caramel-like sponge, then soaked in a silky toffee sauce until every bite is deeply comforting. It's the kind of dessert that feels nostalgic yet timeless — best served warm, with melting vanilla ice cream and an extra spoon of sauce poured generously over the top.",
+      "prep_time_mins": 30,
+      "cook_time_mins": 40,
+      "servings": 6,
+      "hero_image": "sticky-toffee-pudding/1768290969489-IMG_5605.JPG",
+      "instagram_reel": "https://www.instagram.com/p/DRNO4lQjPVx/",
+      "ingredient_sections": [
+        {
+          "section": "Ingredients for the pudding",
+          "items": [
+            "225g Medjool dates, pitted and chopped",
+            "200ml water",
+            "1 tsp baking soda",
+            "100g unsalted butter, softened",
+            "50g brown sugar",
+            "1 tbsp treacle",
+            "1 tbsp golden syrup",
+            "2 large eggs",
+            "Seeds from 1 vanilla pod (reserve pod for sauce)",
+            "175g all-purpose flour",
+            "2 tsp baking powder"
+          ]
+        },
+        {
+          "section": "For the sticky toffee sauce",
+          "items": [
+            "150g unsalted butter",
+            "250g dark muscovado sugar",
+            "1 tbsp treacle",
+            "1 tbsp golden syrup",
+            "250ml double cream",
+            "Pinch of sea salt",
+            "Reserved vanilla pod"
+          ]
+        }
+      ],
+      "method": [
+        "Place the chopped dates and water in a saucepan. Simmer gently for 10 minutes until softened. Stir in the baking soda (it will foam) and blend smooth with an immersion blender. Set aside to cool slightly.",
+        "In a large bowl or food processor, beat together the butter, brown sugar, treacle, and golden syrup until smooth and creamy. Add the eggs one at a time, then mix in the vanilla seeds and the date purée until fully combined.",
+        "Sift in the flour and baking powder, and fold gently until the mixture is light and fluffy.",
+        "Butter a baking dish and pour in the batter. Bake at 180°C (350°F) for 25–40 minutes, depending on the dish size. Check after 20 minutes — insert a skewer or chopstick into the center; it should come out mostly clean with a few moist crumbs. The edges should be set and the center slightly springy.",
+        "In a saucepan, melt together the butter, muscovado sugar, treacle, and golden syrup over medium heat for 4–5 minutes. Stir in the double cream and reserved vanilla pod, then simmer for 5–10 minutes until thickened. Finish with a pinch of sea salt.",
+        "When the pudding is done, poke holes all over the top with a skewer. Pour the hot toffee sauce over the warm pudding and let it soak for 10–15 minutes.",
+        "Serve warm with vanilla bean ice cream, a drizzle of extra sauce, and a sprinkle of sea salt."
+      ],
+      "notes": null
+    },
+    {
+      "title": "Kind Bars",
+      "slug": "kind-bars",
+      "category": "Snacks",
+      "tags": [
+        "Snacks",
+        "kind bars"
+      ],
+      "excerpt": "This is my version of homemade Kind-style bars. They are simple, require no baking and they taste so good! A mix of toasted nuts and oats bound together with a lightly sweet, nutty base creates a bar that's satisfying without feeling heavy. They're ideal to prep at the start of the week and keep on hand for busy mornings, post-gym fuel, or an afternoon pick-me-up when you want something sweet but balanced. The recipe is intentionally flexible, you can swap in your favourite nuts, add a scoop of protein powder, or adjust the sweetness to suit your taste. Once you make them, they'll quickly become one of those recipes you return to again and again.",
+      "prep_time_mins": 45,
+      "cook_time_mins": 0,
+      "servings": 12,
+      "hero_image": "kind-bars/1767945028848-IMG_7426.JPG",
+      "instagram_reel": "https://www.instagram.com/reel/DTLcttyjGuK/",
+      "ingredients": [
+        "1 cup oats",
+        "1/2 cup walnuts",
+        "1/2 cup pecans",
+        "1/2 cup Rice Krispies cereal",
+        "1/2 cup peanut butter",
+        "1/4 cup whole pistachios",
+        "1/3 cup honey",
+        "1 tbsp seeds",
+        "1 tbsp maple syrup",
+        "1 tsp vanilla extract",
+        "25g of dark chocolate",
+        "Pinch of salt"
+      ],
+      "method": [
+        "In a pan over medium heat, toast the oats, walnuts, pecans & pistachios slightly until they give off a nice aroma. Transfer these to a bowl to cool then add in the Rice Krispies, seeds and salt.",
+        "Using the same pan, add in the peanut butter, maple syrup, honey, vanilla extract, salt and cook until it's combined.",
+        "Once cooked, transfer to the bowl of dry ingredients and mix well together until all is combined.",
+        "Add mixture to moulds to shape. Meanwhile, melt the chocolate in a microwave or stove.",
+        "Drizzle the chocolate on top of the bars",
+        "Put in the freezer for about 30 minutes",
+        "Eat and enjoy!"
+      ],
+      "notes": "Feel free to get creative and use alternative nuts! Crushed almonds work really well for that added crunch or mixing in a bit of protein for the post-gym gains!"
+    },
+    {
+      "title": "Classic Italian Meatballs",
+      "slug": "classic-italian-meatballs",
+      "category": "Mains",
+      "tags": [
+        "italian",
+        "comfort-food",
+        "pasta"
+      ],
+      "excerpt": "Tender, juicy meatballs in a rich tomato sauce. A family favorite that's perfect for Sunday dinners.",
+      "prep_time_mins": 20,
+      "cook_time_mins": 45,
+      "servings": 6,
+      "hero_image_external": "https://images.unsplash.com/photo-1529042410759-befb1204b468",
+      "instagram_reel": null,
+      "content_flag": "SUSPECTED DEMO/PLACEHOLDER CONTENT — stock Unsplash image, generic copy, US units. Confirm whether to keep, rewrite, or drop.",
+      "ingredients": [
+        "500g ground beef",
+        "250g ground pork",
+        "1 cup breadcrumbs",
+        "1/2 cup parmesan, grated",
+        "2 eggs",
+        "3 cloves garlic, minced",
+        "1/4 cup fresh parsley, chopped",
+        "Salt and pepper to taste",
+        "2 cans crushed tomatoes",
+        "1 onion, diced"
+      ],
+      "method": [
+        "Mix ground beef, pork, breadcrumbs, parmesan, eggs, garlic, and parsley in a large bowl.",
+        "Season with salt and pepper, then form into golf ball-sized meatballs.",
+        "In a large pan, brown meatballs on all sides over medium-high heat.",
+        "Sauté onion until soft, then add crushed tomatoes and bring to simmer.",
+        "Add meatballs to sauce and simmer for 25-30 minutes until cooked through.",
+        "Serve over your favorite pasta with extra parmesan on top."
+      ],
+      "notes": "For extra tender meatballs, soak the breadcrumbs in milk for 5 minutes before mixing."
+    },
+    {
+      "title": "Crispy Bruschetta",
+      "slug": "crispy-bruschetta",
+      "category": "Starters",
+      "tags": [
+        "italian",
+        "appetizer",
+        "vegetarian"
+      ],
+      "excerpt": "Fresh tomatoes, basil, and garlic on perfectly toasted bread. The ultimate Italian starter.",
+      "prep_time_mins": 15,
+      "cook_time_mins": 5,
+      "servings": 8,
+      "hero_image_external": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f",
+      "instagram_reel": null,
+      "content_flag": "SUSPECTED DEMO/PLACEHOLDER CONTENT — stock Unsplash image, generic copy, US units. Confirm whether to keep, rewrite, or drop.",
+      "ingredients": [
+        "1 baguette, sliced",
+        "4 ripe tomatoes, diced",
+        "3 cloves garlic, minced",
+        "1/4 cup fresh basil, chopped",
+        "3 tbsp olive oil",
+        "1 tbsp balsamic vinegar",
+        "Salt and pepper to taste"
+      ],
+      "method": [
+        "Preheat oven to 400°F (200°C).",
+        "Arrange baguette slices on baking sheet, drizzle with olive oil.",
+        "Toast until golden, about 5-7 minutes.",
+        "Mix tomatoes, garlic, basil, remaining olive oil, and balsamic vinegar.",
+        "Season with salt and pepper.",
+        "Top toasted bread with tomato mixture just before serving."
+      ],
+      "notes": "Rub the toasted bread with a garlic clove for extra flavor."
+    },
+    {
+      "title": "Chocolate Lava Cake",
+      "slug": "chocolate-lava-cake",
+      "category": "Desserts",
+      "tags": [
+        "chocolate",
+        "dessert",
+        "special-occasion"
+      ],
+      "excerpt": "Rich, decadent chocolate cake with a molten center. An impressive dessert that's easier than you think.",
+      "prep_time_mins": 15,
+      "cook_time_mins": 12,
+      "servings": 4,
+      "hero_image_external": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51",
+      "instagram_reel": null,
+      "content_flag": "SUSPECTED DEMO/PLACEHOLDER CONTENT — stock Unsplash image, generic copy, US units. Confirm whether to keep, rewrite, or drop.",
+      "ingredients": [
+        "200g dark chocolate, chopped",
+        "100g butter",
+        "2 eggs",
+        "2 egg yolks",
+        "50g sugar",
+        "2 tbsp flour",
+        "Butter and cocoa for ramekins"
+      ],
+      "method": [
+        "Preheat oven to 425°F (220°C). Butter 4 ramekins and dust with cocoa powder.",
+        "Melt chocolate and butter together, stirring until smooth.",
+        "Whisk eggs, egg yolks, and sugar until thick and pale.",
+        "Fold chocolate mixture into eggs, then fold in flour.",
+        "Divide batter among ramekins.",
+        "Bake 10-12 minutes until edges are set but center is soft.",
+        "Let cool 1 minute, then invert onto plates and serve immediately."
+      ],
+      "notes": "Serve with vanilla ice cream or fresh berries for the perfect contrast."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "title": "Kind Bars",
+  "slug": "kind-bars",
+  "number": 1,
+  "category": "Snacks",
+  "place": {
+    "city": "London",
+    "country": "United Kingdom"
+  },
+  "tags": [
+    "Snacks",
+    "kind bars"
+  ],
+  "excerpt": "This is my version of homemade Kind-style bars. They are simple, require no baking and they taste so good! A mix of toasted nuts and oats bound together with a lightly sweet, nutty base creates a bar that's satisfying without feeling heavy. They're ideal to prep at the start of the week and keep on hand for busy mornings, post-gym fuel, or an afternoon pick-me-up when you want something sweet but balanced. The recipe is intentionally flexible, you can swap in your favourite nuts, add a scoop of protein powder, or adjust the sweetness to suit your taste. Once you make them, they'll quickly become one of those recipes you return to again and again.",
+  "prep_time_mins": 45,
+  "cook_time_mins": 0,
+  "servings": {
+    "count": 12,
+    "unit": "makes"
+  },
+  "hero_image": "/images/recipes/kind-bars/hero.jpg",
+  "hero_alt": "Homemade Kind-style bars with toasted nuts and a chocolate drizzle",
+  "instagram_reel": "https://www.instagram.com/reel/DTLcttyjGuK/",
+  "ingredients": [
+    {
+      "items": [
+        {
+          "qty": 1,
+          "unit": "cup",
+          "item": "oats"
+        },
+        {
+          "qty": 0.5,
+          "unit": "cup",
+          "item": "walnuts"
+        },
+        {
+          "qty": 0.5,
+          "unit": "cup",
+          "item": "pecans"
+        },
+        {
+          "qty": 0.5,
+          "unit": "cup",
+          "item": "Rice Krispies cereal"
+        },
+        {
+          "qty": 0.5,
+          "unit": "cup",
+          "item": "peanut butter"
+        },
+        {
+          "qty": 0.25,
+          "unit": "cup",
+          "item": "whole pistachios"
+        },
+        {
+          "qty": 0.3333333333333333,
+          "unit": "cup",
+          "item": "honey"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "seeds"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "maple syrup"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "dark chocolate"
+        },
+        {
+          "qty": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "steps": [
+        {
+          "text": "In a pan over medium heat, toast the oats, walnuts, pecans & pistachios slightly until they give off a nice aroma. Transfer these to a bowl to cool then add in the Rice Krispies, seeds and salt."
+        },
+        {
+          "text": "Using the same pan, add in the peanut butter, maple syrup, honey, vanilla extract, salt and cook until it's combined."
+        },
+        {
+          "text": "Once cooked, transfer to the bowl of dry ingredients and mix well together until all is combined."
+        },
+        {
+          "text": "Add mixture to moulds to shape. Meanwhile, melt the chocolate in a microwave or stove."
+        },
+        {
+          "text": "Drizzle the chocolate on top of the bars"
+        },
+        {
+          "text": "Put in the freezer for about 30 minutes"
+        },
+        {
+          "text": "Eat and enjoy!"
+        }
+      ]
+    }
+  ],
+  "notes": "Feel free to get creative and use alternative nuts! Crushed almonds work really well for that added crunch or mixing in a bit of protein for the post-gym gains!",
+  "published": "2026-05-31T09:00:00.000Z",
+  "featured": false
+}

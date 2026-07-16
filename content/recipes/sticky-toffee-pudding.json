@@ -1,0 +1,155 @@
+{
+  "title": "Sticky Toffee Pudding",
+  "slug": "sticky-toffee-pudding",
+  "number": 2,
+  "category": "Desserts",
+  "place": {
+    "country": "United Kingdom"
+  },
+  "tags": [
+    "Dessert",
+    "British",
+    "Comfort Food",
+    "Sticky Toffee",
+    "Pudding"
+  ],
+  "excerpt": "A true British classic, reimagined with care. This sticky toffee pudding is impossibly soft and rich, made with sweet dates folded into a warm, caramel-like sponge, then soaked in a silky toffee sauce until every bite is deeply comforting. It's the kind of dessert that feels nostalgic yet timeless — best served warm, with melting vanilla ice cream and an extra spoon of sauce poured generously over the top.",
+  "prep_time_mins": 30,
+  "cook_time_mins": 40,
+  "servings": {
+    "count": 6,
+    "unit": "serves"
+  },
+  "hero_image": "/images/recipes/sticky-toffee-pudding/hero.jpg",
+  "hero_alt": "Sticky toffee pudding soaked in warm toffee sauce",
+  "instagram_reel": "https://www.instagram.com/p/DRNO4lQjPVx/",
+  "ingredients": [
+    {
+      "section": "Ingredients for the pudding",
+      "items": [
+        {
+          "qty": 225,
+          "unit": "g",
+          "item": "Medjool dates",
+          "note": "pitted and chopped"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "item": "water"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "unsalted butter",
+          "note": "softened"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "brown sugar"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "treacle"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "golden syrup"
+        },
+        {
+          "qty": 2,
+          "item": "large eggs"
+        },
+        {
+          "item": "Seeds from 1 vanilla pod (reserve pod for sauce)"
+        },
+        {
+          "qty": 175,
+          "unit": "g",
+          "item": "all-purpose flour"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "baking powder"
+        }
+      ]
+    },
+    {
+      "section": "For the sticky toffee sauce",
+      "items": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "unsalted butter"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "dark muscovado sugar"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "treacle"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "golden syrup"
+        },
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "double cream"
+        },
+        {
+          "qty": 1,
+          "unit": "pinch",
+          "item": "sea salt"
+        },
+        {
+          "item": "Reserved vanilla pod"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "steps": [
+        {
+          "text": "Place the chopped dates and water in a saucepan. Simmer gently for 10 minutes until softened. Stir in the baking soda (it will foam) and blend smooth with an immersion blender. Set aside to cool slightly."
+        },
+        {
+          "text": "In a large bowl or food processor, beat together the butter, brown sugar, treacle, and golden syrup until smooth and creamy. Add the eggs one at a time, then mix in the vanilla seeds and the date purée until fully combined."
+        },
+        {
+          "text": "Sift in the flour and baking powder, and fold gently until the mixture is light and fluffy."
+        },
+        {
+          "text": "Butter a baking dish and pour in the batter. Bake at 180°C (350°F) for 25–40 minutes, depending on the dish size. Check after 20 minutes — insert a skewer or chopstick into the center; it should come out mostly clean with a few moist crumbs. The edges should be set and the center slightly springy."
+        },
+        {
+          "text": "In a saucepan, melt together the butter, muscovado sugar, treacle, and golden syrup over medium heat for 4–5 minutes. Stir in the double cream and reserved vanilla pod, then simmer for 5–10 minutes until thickened. Finish with a pinch of sea salt."
+        },
+        {
+          "text": "When the pudding is done, poke holes all over the top with a skewer. Pour the hot toffee sauce over the warm pudding and let it soak for 10–15 minutes."
+        },
+        {
+          "text": "Serve warm with vanilla bean ice cream, a drizzle of extra sauce, and a sprinkle of sea salt."
+        }
+      ]
+    }
+  ],
+  "notes": null,
+  "published": "2026-06-07T09:00:00.000Z",
+  "featured": false
+}

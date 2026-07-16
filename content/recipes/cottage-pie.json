@@ -1,0 +1,118 @@
+{
+  "title": "Cottage Pie",
+  "slug": "cottage-pie",
+  "number": 3,
+  "category": "Mains",
+  "place": {
+    "country": "United Kingdom"
+  },
+  "tags": [
+    "British",
+    "Pie",
+    "Comfort Food"
+  ],
+  "excerpt": "Cottage Pie is the kind of dish that never goes out of style. Rich, slow-simmered beef layered with tender vegetables and finished with a blanket of creamy mashed potatoes, baked until golden and lightly crisp on top. It's hearty, familiar, and endlessly comforting — the sort of meal that warms you from the inside out.",
+  "prep_time_mins": 30,
+  "cook_time_mins": 45,
+  "servings": {
+    "count": 4,
+    "unit": "serves"
+  },
+  "hero_image": "/images/recipes/cottage-pie/hero.jpg",
+  "hero_alt": "Cottage pie with a golden, crisped mashed potato topping",
+  "instagram_reel": null,
+  "ingredients": [
+    {
+      "items": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "beef mince"
+        },
+        {
+          "qty": 1,
+          "item": "finely diced onion"
+        },
+        {
+          "qty": 1,
+          "item": "finely diced carrot"
+        },
+        {
+          "qty": 1,
+          "item": "finely diced celery"
+        },
+        {
+          "qty": 2,
+          "unit": "clove",
+          "item": "crushed garlic"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "tomato puree"
+        },
+        {
+          "item": "Fresh herbs: rosemary",
+          "note": "thyme, bay leaf"
+        },
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "red wine"
+        },
+        {
+          "qty": 1,
+          "unit": "kg",
+          "item": "Maris Piper potatoes"
+        },
+        {
+          "qty": 1,
+          "unit": "knob",
+          "item": "butter"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "steps": [
+        {
+          "text": "Throw ~500g minced beef into a medium-high pan laced with olive oil"
+        },
+        {
+          "text": "Cook out the water and then fry until it starts to caramelise ~7 mins, then add in 1 finely diced onion, carrot and stick of celery"
+        },
+        {
+          "text": "Once fragrant, add in 2 tbsp of tomato puree and a bunch of fresh herbs like rosemary, thyme, bay leaf, mix to combine, then deglaze with 250ml of red wine"
+        },
+        {
+          "text": "Allow the wine to reduce for 2 mins, then go in with 300ml beef or chicken stock"
+        },
+        {
+          "text": "Simmer on low for an hour till it's thick and delicious, then add in some frozen peas and your filling is done"
+        },
+        {
+          "text": "Mashed potato: peel and boil 1kg of Maris Piper potatoes, then chop and boil till very tender ~12 mins"
+        },
+        {
+          "text": "Strain then mash and season with sea salt, black pepper and add in a few knobs of butter"
+        },
+        {
+          "text": "Combine together, then add in a dash of milk, a little grated cheddar, some parmigiano and combine - then once cooled a little throw in two egg yolks"
+        },
+        {
+          "text": "Assembly: add your cooled beef mince to a baking dish, then top with your mashed potato and smooth out"
+        },
+        {
+          "text": "Score a few lines with a fork, grate over more parmigiano, then bake at 200c for 30 mins or till the top is crisp"
+        },
+        {
+          "text": "Let this rest for 20 mins before slicing"
+        }
+      ]
+    }
+  ],
+  "notes": null,
+  "published": "2026-06-14T09:00:00.000Z",
+  "featured": false
+}

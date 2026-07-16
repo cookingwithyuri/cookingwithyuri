@@ -1,0 +1,227 @@
+{
+  "title": "Bao Buns with Char Siu Pork",
+  "slug": "bao-buns-with-char-siu-pork",
+  "number": 5,
+  "category": "Mains",
+  "place": {
+    "country": "China"
+  },
+  "tags": [
+    "Chinese",
+    "Buns",
+    "dough"
+  ],
+  "excerpt": "Bao buns are soft, cloud-like pillows of steamed bread, warm and gently sweet, designed to cradle bold, savoury fillings. Light as air yet deeply comforting, they're the perfect balance of delicate texture and rich flavour — whether filled with slow-braised meats, crisp vegetables, or something spicy and indulgent. Each bite is tender, warm, and satisfying. Simple dough. Endless possibilities.",
+  "prep_time_mins": 60,
+  "cook_time_mins": 40,
+  "servings": {
+    "count": 4,
+    "unit": "makes"
+  },
+  "hero_image": "/images/recipes/bao-buns-with-char-siu-pork/hero.jpg",
+  "hero_alt": "Steamed bao buns filled with sticky glazed char siu pork",
+  "instagram_reel": "https://www.instagram.com/p/DMs5klrMzny/",
+  "ingredients": [
+    {
+      "section": "Bao Ingredients",
+      "items": [
+        {
+          "qty": 360,
+          "unit": "ml",
+          "item": "whole milk - warm"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "instant yeast"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "sugar"
+        },
+        {
+          "qty": 600,
+          "unit": "g",
+          "item": "all purpose flour"
+        },
+        {
+          "qty": 6,
+          "unit": "g",
+          "item": "baking powder"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "section": "Char Siu Pork Ingredients",
+      "items": [
+        {
+          "qty": 1.5,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "qty": 0.25,
+          "unit": "cup",
+          "item": "honey"
+        },
+        {
+          "qty": 0.25,
+          "unit": "cup",
+          "item": "hoisin sauce"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "light soy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "dark soy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "Chinese five spice powder"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "oil (vegetable or canola)"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "red food colouring"
+        }
+      ]
+    },
+    {
+      "section": "Pickled Carrot",
+      "items": [
+        {
+          "qty": 1,
+          "item": "medium carrot",
+          "note": "peeled"
+        },
+        {
+          "qty": 0.25,
+          "item": "large daikon or white radish",
+          "note": "peeled, cut the same as carrots"
+        },
+        {
+          "qty": 1,
+          "unit": "cup",
+          "item": "boiling water"
+        },
+        {
+          "qty": 4,
+          "unit": "tbsp",
+          "item": "white sugar"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "fine salt"
+        },
+        {
+          "qty": 6,
+          "unit": "tbsp",
+          "item": "rice wine vinegar"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "section": "Method Bao Buns",
+      "steps": [
+        {
+          "text": "Mix the milk, yeast and sugar in a bowl - rest for 5 minutes"
+        },
+        {
+          "text": "In a separate bowl add the flour, baking powder and salt - whisk"
+        },
+        {
+          "text": "Add the wet mixture to the dry - knead until smooth (3-5 mins). Cover with cling film, rest for 10 minutes and then knead again until smooth (1-2 mins)"
+        },
+        {
+          "text": "Place in a bowl, cover and let it rise for an hour."
+        },
+        {
+          "text": "In the meantime, cut squares of parchment paper"
+        },
+        {
+          "text": "Hit the air out of the dough and cut into 50-70 gram pieces. Form them into balls"
+        },
+        {
+          "text": "Cover them with a damp towel to keep them from drying out"
+        },
+        {
+          "text": "Lightly flour the work surface and roll them to 2 1/4 x 4 1/2 inch & 1/4 inch thick"
+        },
+        {
+          "text": "Brush one side with vegetable oil > fold on a piece of parchment paper"
+        },
+        {
+          "text": "Place on baking sheet and let them rise for 10 mins"
+        },
+        {
+          "text": "Get pot of simmering water > place the steamer on top > add buns > cover and let them steam for 10 minutes in low-to-medium heat (don't remove the lid to check)."
+        },
+        {
+          "text": "After 10 minutes, cut the heat and let them sit there for a further 4 minutes. Then they're ready"
+        }
+      ]
+    },
+    {
+      "section": "Method Char Siu Pork",
+      "steps": [
+        {
+          "text": "Pre-heat oven to 180 degrees"
+        },
+        {
+          "text": "Cut pork in half to make two long strips. Mix marinade ingredients in a bowl. Place the pork and marinade in a stain proof container or ziplock bag. Marinate 24 to 48 hours in the fridge (3 hours is the bare minimum)."
+        },
+        {
+          "text": "Remove pork from the marinade, save marinade. Place pork on rack and place in oven for 20 minutes. You can also add water to a tray in the oven to create more humidity to help tenderise the pork."
+        },
+        {
+          "text": "While waiting, transfer the reserved marinade to a small saucepan and add the extra honey. Heat over medium-high until it begins to simmer, then let it cook for around 2 minutes until it thickens slightly. Take off the heat and set aside."
+        },
+        {
+          "text": "Take the pork out of the oven and brush it generously with the marinade, then flip it over and brush the other side. Return to the oven and roast for another 20 minutes."
+        },
+        {
+          "text": "Remove the pork again, brush with more marinade, flip, brush the other side, and roast for an additional 20 minutes. If it starts to brown too quickly, loosely cover with foil."
+        },
+        {
+          "text": "Brush with one final layer of marinade and bake for another 10 minutes, or until the outside is caramelised and sticky. The pork should be tender but still hold together, not falling apart like pulled pork. Let it rest for 10 minutes before slicing."
+        }
+      ]
+    },
+    {
+      "section": "Method Pickled Carrots",
+      "steps": [
+        {
+          "text": "In a bowl or jar, mix the salt and sugar into the hot water until fully dissolved. Pour in the vinegar and stir to combine. Add the carrots and daikon, ensuring they are mostly submerged in the liquid."
+        },
+        {
+          "text": "Let it rest for at least 2-3 hours"
+        },
+        {
+          "text": "Drain well before using, or simply remove the amount of vegetables you need, leaving the liquid behind."
+        }
+      ]
+    }
+  ],
+  "notes": "Fill the buns with anything from slow-braised meats and crispy fried chicken to roasted vegetables, mushrooms, prawns, or tofu, and let texture and contrast do the work.",
+  "published": "2026-06-28T09:00:00.000Z",
+  "featured": false
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Brigadeiro",
+  "slug": "brigadeiro",
+  "number": 4,
+  "category": "Snacks",
+  "place": {
+    "country": "Brazil"
+  },
+  "tags": [
+    "Brazilian",
+    "Chocolate Truffle",
+    "Sweet Treat",
+    "Rich"
+  ],
+  "excerpt": "Brigadeiro is Brazil's most beloved sweet — small chocolate truffle balls that are rich, fudgy, and irresistibly moreish. Made by slowly cooking condensed milk with cocoa until thick and glossy, then rolled into bite-sized spheres and coated in chocolate sprinkles, they're simple in form but deeply indulgent. Soft in the centre, slightly chewy on the outside, and full of pure chocolate comfort. One is never enough.",
+  "prep_time_mins": 20,
+  "cook_time_mins": 0,
+  "servings": {
+    "count": 21,
+    "unit": "makes"
+  },
+  "hero_image": "/images/recipes/brigadeiro/hero.jpg",
+  "hero_alt": "Brigadeiro truffles rolled in chocolate sprinkles",
+  "instagram_reel": "https://www.instagram.com/p/DMiR5Hnsc0k/",
+  "ingredients": [
+    {
+      "items": [
+        {
+          "qty": 395,
+          "unit": "g",
+          "item": "sweetened condensed milk"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "double cream"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "margarine or unsalted butter"
+        },
+        {
+          "qty": 23,
+          "unit": "g",
+          "item": "cocoa powder (50% dark)"
+        },
+        {
+          "item": "Mini chocolate flakes"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "steps": [
+        {
+          "text": "Add the condensed milk and cacao powder to a pan (off heat) and mix together well"
+        },
+        {
+          "text": "Add in the double cream, mix well. Then add the margarine and turn on the heat"
+        },
+        {
+          "text": "Mix over high heat constantly without stopping until the mixture thickens and leaves a clear path"
+        },
+        {
+          "text": "Remove off the pan and continue to stir for another minute to help give it the shine"
+        },
+        {
+          "text": "Place cling film over a container and pour in the mixture. Wrap up the mixture and set aside to cool"
+        },
+        {
+          "text": "Take out tub and massage the dough slightly to activate the fat in the mixture and to give the brigadeiro more shine + allows the chocolate flakes to stick to the mixture better"
+        },
+        {
+          "text": "Roll out small portions (approx. 18 grams) and place into a bowl of chocolate flakes"
+        },
+        {
+          "text": "Place into a holder and serve. Enjoy!"
+        }
+      ]
+    }
+  ],
+  "notes": "Beyond the classic chocolate, brigadeiro can be reinvented in countless ways — from pistachio and hazelnut to coffee, coconut, salted caramel, or citrus — each coating and flavour giving this little sweet a whole new personality.",
+  "published": "2026-06-21T09:00:00.000Z",
+  "featured": false
+}
