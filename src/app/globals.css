@@ -34,8 +34,32 @@
   --max-width-content: 1200px;
   --max-width-reading: 720px;
   --radius-card: 1rem;
+
+  /* §6.4 marquee strip */
+  --animate-marquee: marquee 18s linear infinite;
 }
 
 body {
   font-family: var(--font-body);
+}
+
+/* §10 accessibility floor: visible focus rings, 2px terracotta offset. */
+:focus-visible {
+  outline: 2px solid var(--color-terracotta);
+  outline-offset: 2px;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
 }

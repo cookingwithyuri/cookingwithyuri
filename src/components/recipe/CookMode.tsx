@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "motion/react";
 import { useRecipeState } from "./RecipeContext";
 import { TimerChip } from "./TimerChip";
 import { formatScaledQty } from "@/lib/scale";
+import { usePrefersReducedMotion } from "@/lib/motion";
 import type { Ingredient } from "@/lib/schema";
 
 const INSTAGRAM_PROFILE = "https://www.instagram.com/cookingwithyuri/";
@@ -35,6 +36,7 @@ function findMatchingIngredients(
 export function CookMode() {
   const { recipe, cookModeOpen, closeCookMode, cookStepIndex, setCookStepIndex, factor } =
     useRecipeState();
+  const reducedMotion = usePrefersReducedMotion();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const wakeLockRef = useRef<WakeLockSentinel | null>(null);
   const touchStartX = useRef<number | null>(null);
@@ -219,10 +221,10 @@ export function CookMode() {
             current && (
               <motion.div
                 key={cookStepIndex}
-                initial={{ opacity: 0, y: 8 }}
+                initial={reducedMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.25 }}
+                exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
+                transition={{ duration: reducedMotion ? 0.15 : 0.25 }}
                 className="mx-auto flex max-w-xl flex-col gap-5"
               >
                 {current.section && (

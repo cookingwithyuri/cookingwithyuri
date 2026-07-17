@@ -14,23 +14,29 @@ function formatRemaining(ms: number): string {
 
 function SingleTimer({ timer }: { timer: Timer }) {
   const { dismissTimer } = useRecipeState();
-  const [remaining, setRemaining] = useState(timer.endsAt - Date.now());
+  // Seeded from the (pure) duration; corrected to the real clock-based
+  // remainder on the first interval tick below.
+  const [remaining, setRemaining] = useState(timer.durationMins * 60_000);
   const [done, setDone] = useState(false);
 
   useEffect(() => {
-    const interval = setInterval(() => {
+    let notified = false;
+    const tick = () => {
       const left = timer.endsAt - Date.now();
       setRemaining(left);
-      if (left <= 0 && !done) {
+      if (left <= 0 && !notified) {
+        notified = true;
         setDone(true);
         playChime();
         if (typeof Notification !== "undefined" && Notification.permission === "granted") {
           new Notification("Timer done", { body: timer.label });
         }
       }
-    }, 250);
+    };
+    tick();
+    const interval = setInterval(tick, 250);
     return () => clearInterval(interval);
-  }, [timer, done]);
+  }, [timer]);
 
   useEffect(() => {
     if (!done) return;
